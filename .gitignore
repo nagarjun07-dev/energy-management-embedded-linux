@@ -1,0 +1,33 @@
+# ===== Build artifacts =====
+*.o
+*.so
+*.a
+*.exe
+a.out
+
+# ===== Dependency files =====
+.dep
+
+# ===== Runtime files =====
+myfifo
+
+# ===== Editor files =====
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ===== OS files =====
+.DS_Store
+
+# ===== Logs =====
+*.log
+
+# ===== Core dumps =====
+core
+core.*
+
+# ===== Temporary files =====
+tmp/
+
